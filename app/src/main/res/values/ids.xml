@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="etFullName" type="id" />
+    <item name="etUsername" type="id" />
+    <item name="etAge" type="id" />
+    <item name="etEmail" type="id" />
+    <item name="rbMale" type="id" />
+    <item name="rbFemale" type="id" />
+    <item name="etPassword" type="id" />
+    <item name="etConfirmPassword" type="id" />
+    <item name="btnSubmit" type="id" />
+</resources>
